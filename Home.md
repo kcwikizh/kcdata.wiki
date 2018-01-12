@@ -1,1 +1,1 @@
-Welcome to the kcdata wiki!
+[poi.json文档](https://github.com/kcwikizh/kcdata/wiki/Quest)
