@@ -1,1 +1,1 @@
-[poi.json文档](https://github.com/kcwikizh/kcdata/wiki/Quest)
+[任务](https://github.com/kcwikizh/kcdata/wiki/Quest)
