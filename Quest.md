@@ -20,8 +20,8 @@
   - `1`单次
   - `2`日常
   - `3`周常
-  - `4`-3rd/-7th/-0th
-  - `5`-2nd/-8th
+  - `4`-3rd/-7th/-0th(在日期末尾为3, 7, 0的日子里出现的任务)(仅Bd4 截止20180113)
+  - `5`-2nd/-8th(在日期末尾是2, 8的日子出现的任务)(仅Bd6 截止20180113)
   - `6`月常
   - `7`季常
 - `name` `string`任务名
@@ -33,6 +33,23 @@
 - `reward_other` `array[object]`任务奖励 其他奖励
 - `prerequisite` `array[number]`前置任务game_id
 - `requirements` `object`任务满足条件
+  - `category` `string`任务满足条件的类别
+    - `simple`简单任务
+    - `fleet`编成
+    - `sortie`出击
+    - `sink`击沉
+    - `excercise`演习
+    - `expedition`远征
+    - `modelconversion`机种转换
+    - `scrapequipment`废弃某种装备
+    - `equipexchange`装备准备
+    - `modernization`近代化改修/舰装合成
+    - `and` 复杂任务连接多个条件
+    - `a-gou`あ号作戦
+
+## requirements详细说明
+
+- TODO
 
 ## Example
 ```
