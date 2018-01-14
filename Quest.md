@@ -2,6 +2,8 @@
 
 - [kcdata](https://github.com/kcwikizh/kcdata)/[quest](https://github.com/kcwikizh/kcdata/tree/gh-pages/quest)/[poi.json](https://github.com/kcwikizh/kcdata/blob/gh-pages/quest/poi.json)
 
+[game_id 获取地址](https://poi.0u0.moe/dump/quests.csv.gz)
+
 ## 字段说明
 
 - `game_id` `number`api上使用的任务识别号
