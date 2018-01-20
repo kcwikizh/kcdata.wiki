@@ -1,12 +1,12 @@
-## 文件
+## 概要
 
-- [kcdata](https://github.com/kcwikizh/kcdata)/[quest](https://github.com/kcwikizh/kcdata/tree/gh-pages/quest)/[poi.json](https://github.com/kcwikizh/kcdata/blob/gh-pages/quest/poi.json)
+- 这篇wiki描述的文件位于[kcdata](https://github.com/kcwikizh/kcdata)/[quest](https://github.com/kcwikizh/kcdata/tree/gh-pages/quest)/[poi.json](https://github.com/kcwikizh/kcdata/blob/gh-pages/quest/poi.json)
 
-[game_id 获取地址](https://poi.0u0.moe/dump/quests.csv.gz)
+该文件是提供给poi任务信息插件[plugin-quest](https://github.com/poooi/plugin-quest)使用的，具体数据文件位置`%appdata%\poi\plugins\node_modules\poi-plugin-quest-info\assets\data.json`(windows)
 
 ## 字段说明
 
-- `game_id` `number`api上使用的任务识别号
+- `game_id` `number`api上使用的任务识别号 [game_id 获取地址](https://poi.0u0.moe/dump/quests.csv.gz)
 - `wiki_id` `string`任务在wiki的编号
 - `category`任务类别
   - `1`编成
@@ -87,6 +87,10 @@
     }
   }
 ```
+
+## 测试方法
+
+通过在开发者工具中以如下方式设置自定义数据的路径`config.set('plugin.quest.path', YOUR_PATH)`之后只需要禁用再启用插件就可以重新加载任务数据
 
 ## 参考文献
 
