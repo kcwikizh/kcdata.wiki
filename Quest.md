@@ -2,7 +2,7 @@
 
 - 这篇wiki描述的文件位于[kcdata](https://github.com/kcwikizh/kcdata)/[quest](https://github.com/kcwikizh/kcdata/tree/gh-pages/quest)/[poi.json](https://github.com/kcwikizh/kcdata/blob/gh-pages/quest/poi.json)
 
-该文件是提供给poi任务信息插件[plugin-quest](https://github.com/poooi/plugin-quest)使用的，具体数据文件位置`%appdata%\poi\plugins\node_modules\poi-plugin-quest-info\assets\data.json`(windows)
+该文件是提供给poi任务信息插件[plugin-quest](https://github.com/poooi/plugin-quest)使用，插件内数据文件位置`%appdata%\poi\plugins\node_modules\poi-plugin-quest-info\assets\data.json`(windows)
 
 ## 字段说明
 
@@ -74,7 +74,6 @@
       }
     ],
     "prerequisite": [
-
     ],
     "requirements": {
       "category": "fleet",
@@ -97,3 +96,4 @@
 - [艦これ任务描述 json 格式设计](http://gizeta.me/other/2017/06/21/kancolle-quest-json-format.html)
 - [ElectronicObserver/apilist](https://github.com/andanteyk/ElectronicObserver/blob/develop/ElectronicObserver/Other/Information/apilist.txt)
 - [poooi/plugin-quest](https://github.com/poooi/plugin-quest/blob/master/index.es)
+- [KC3Kai/kc3-translations/quests.json](https://github.com/KC3Kai/kc3-translations/blob/master/data/jp/quests.json)
