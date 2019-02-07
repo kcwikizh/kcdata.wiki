@@ -1,14 +1,14 @@
 ## 概要
 
 - 这篇wiki描述的文件位于[kcdata](https://github.com/kcwikizh/kcdata)/[quest](https://github.com/kcwikizh/kcdata/tree/gh-pages/quest)/[poi.json](https://github.com/kcwikizh/kcdata/blob/gh-pages/quest/poi.json)
-
-该文件是提供给poi任务信息插件[plugin-quest](https://github.com/poooi/plugin-quest)使用，插件内数据文件位置`%appdata%\poi\plugins\node_modules\poi-plugin-quest-info\assets\data.json`(windows)
+- 该文件是提供给poi任务信息插件[plugin-quest](https://github.com/poooi/plugin-quest)使用，插件内数据文件位置`%appdata%\poi\plugins\node_modules\poi-plugin-quest-info\assets\data.json`(windows)
+- **注意：**`poi.json`是由脚本生成的，请不要直接修改该文件，需要修改时请修改对应`game_id`对应的json文件，然后运行`kcdata/scripts/quest_tool.py --merge --no-patch`生成`poi.json`
 
 ## 字段说明
 
 - `game_id` `number`api上使用的任务识别号 [game_id 获取地址](https://poi.0u0.moe/dump/quests.csv.gz)
 - `wiki_id` `string`任务在wiki的编号
-- `category`任务类别
+- `category` `number`任务类别
   - `1`编成
   - `2`出击
   - `3`演习
@@ -51,7 +51,7 @@
 
 ## requirements详细说明
 
-- TODO
+- 详见 [plugin-quest/reqstr.es](https://github.com/poooi/plugin-quest/blob/master/reqstr.es)
 
 ## Example
 ```
@@ -89,7 +89,7 @@
 
 ## 测试方法
 
-通过在开发者工具中以如下方式设置自定义数据的路径`config.set('plugin.quest.path', YOUR_PATH)`之后只需要禁用再启用插件就可以重新加载任务数据
+通过在`poi`开发者工具中以如下方式设置自定义数据的路径`config.set('plugin.quest.path', YOUR_PATH)`之后只需要禁用再启用任务插件就可以重新加载任务数据
 
 ## 附录
 
