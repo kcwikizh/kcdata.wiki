@@ -132,3 +132,4 @@
 - [ElectronicObserver/apilist](https://github.com/andanteyk/ElectronicObserver/blob/develop/ElectronicObserver/Other/Information/apilist.txt)
 - [poooi/plugin-quest](https://github.com/poooi/plugin-quest/blob/master/index.es)
 - [KC3Kai/kc3-translations/quests.json](https://github.com/KC3Kai/kc3-translations/blob/master/data/jp/quests.json)
+- [名词翻译表 poooi/plugin-translator](https://github.com/poooi/plugin-translator)
