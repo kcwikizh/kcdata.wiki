@@ -1,7 +1,7 @@
 ## 概要
 
 - 这篇wiki描述的文件位于[kcdata](https://github.com/kcwikizh/kcdata)/[quest](https://github.com/kcwikizh/kcdata/tree/gh-pages/quest)/[poi.json](https://github.com/kcwikizh/kcdata/blob/gh-pages/quest/poi.json)
-- 该文件是提供给poi任务信息插件[plugin-quest](https://github.com/poooi/plugin-quest)使用，插件内数据文件位置`%appdata%\poi\plugins\node_modules\poi-plugin-quest-info\assets\data.json`(windows)
+- 该文件是提供给poi任务信息插件[plugin-quest](https://github.com/poooi/plugin-quest)使用，插件内数据文件位置`%appdata%\poi\plugins\node_modules\poi-plugin-quest-info\assets\data.json`(windows)或`/Users/$USER_NAME/Library/Application Support/poi/plugins/node_modules/poi-plugin-quest-info/assets/data.json`(macOS)
 - **注意：**`poi.json`是由脚本生成的，请不要直接修改该文件，需要修改时请修改对应`game_id`对应的json文件，然后运行`kcdata/scripts/quest_tool.py --merge --no-patch`生成`poi.json`
 
 ## 字段说明
