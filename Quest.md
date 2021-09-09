@@ -6,7 +6,7 @@
 
 ## 字段说明
 
-- `game_id` `number`api上使用的任务识别号 [game_id 获取地址](https://poi.0u0.moe/dump/quests.csv.gz)
+- `game_id` `number`api上使用的任务识别号 [game_id 获取地址](https://api.poi.moe/dump/quests.csv.gz)
 - `wiki_id` `string`任务在wiki的编号
 - `category` `number`任务类别
   - `1`编成
